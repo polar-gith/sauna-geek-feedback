@@ -1,0 +1,16 @@
+name: "💬 General feedback / Allgemeines Feedback"
+description: "Praise, criticism, questions / Lob, Kritik, Fragen"
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: "Feedback"
+    validations:
+      required: true
+  - type: dropdown
+    id: rating
+    attributes:
+      label: "How do you like Sauna Geek? / Wie gefällt dir Sauna Geek?"
+      options: ["⭐⭐⭐⭐⭐", "⭐⭐⭐⭐", "⭐⭐⭐", "⭐⭐", "⭐"]

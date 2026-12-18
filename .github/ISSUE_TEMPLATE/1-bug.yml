@@ -1,0 +1,50 @@
+name: "🐞 Bug report / Fehler melden"
+description: "Something does not work as expected / Etwas funktioniert nicht wie erwartet"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to improve **Sauna Geek**! Please do not post personal data (email, phone number).
+        Danke, dass du hilfst, **Sauna Geek** zu verbessern! Bitte keine persönlichen Daten (E-Mail, Telefon) posten.
+  - type: input
+    id: watch
+    attributes:
+      label: "Watch model / Uhrenmodell"
+      placeholder: "e.g. MARQ Adventurer Gen 3, fenix 8"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "App version / App-Version"
+      description: "Connect IQ app → Sauna Geek → version"
+      placeholder: "e.g. 1.0.0"
+  - type: input
+    id: firmware
+    attributes:
+      label: "Watch firmware / Firmware der Uhr"
+      placeholder: "e.g. 8.26"
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened? / Was ist passiert?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / Schritte zum Nachstellen"
+      placeholder: |
+        1. Start visit
+        2. Press LAP …
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect? / Was hast du erwartet?"
+  - type: dropdown
+    id: lang
+    attributes:
+      label: "Watch language / Sprache der Uhr"
+      options: ["English", "Deutsch", "Français", "Italiano", "Español", "Nederlands", "Português", "Polski", "Svenska", "Dansk", "Norsk", "Suomi", "Čeština", "Magyar", "Other / Andere"]

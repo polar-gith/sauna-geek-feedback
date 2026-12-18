@@ -1,0 +1,25 @@
+name: "💡 Feature or change request / Änderungswunsch"
+description: "Idea for a new feature or a change / Idee für eine neue Funktion oder Änderung"
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every idea is welcome. / Jede Idee ist willkommen.
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your idea / Deine Idee"
+      description: "What should Sauna Geek do differently or additionally? / Was soll Sauna Geek anders oder zusätzlich können?"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "Why would it help? / Wofür wäre das gut?"
+  - type: input
+    id: watch
+    attributes:
+      label: "Watch model / Uhrenmodell"
+      placeholder: "e.g. MARQ Adventurer Gen 3"
